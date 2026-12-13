@@ -33,7 +33,6 @@ Artikel, Beilagen, Sonderwünsche und Warenkorb in einer Ansicht.
 ### TV-Anzeige
 
 Abholnummern werden nach „In Bearbeitung“ und „Abholbereit“ getrennt angezeigt.
-Die Überschriften wechseln im Betrieb automatisch zwischen Deutsch und Türkisch.
 
 ![TV-Anzeige mit deutschen Überschriften und farbigen Abholnummern](assets/screenshots/tv.png)
 
@@ -53,7 +52,7 @@ Stückzahlen, Umsatz, kalkulierter Gewinn und Auswertungen nach Artikel und Uhrz
 - Verwaltung von Artikeln, Beilagen, Bildern, Benutzern und Einstellungen
 - Rollenrechte auf dem Server und Audit-Protokoll
 - Backup als ZIP herunterladen und nach Prüfung wieder einspielen
-- Deutsche und türkische Oberfläche, dunkles und helles Design
+- Zweisprachige Oberfläche, dunkles und helles Design
 - Unterstützung mehrerer Kassen mit eigener Kundenanzeige; im beschriebenen
   Praxiseinsatz wird eine Kasse verwendet
 

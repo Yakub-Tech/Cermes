@@ -33,7 +33,6 @@ Products, extras, special requests and the shopping cart in one view.
 ### TV display
 
 Pickup numbers are grouped into “In preparation” and “Ready for pickup”.
-During operation, the headings automatically alternate between German and Turkish.
 
 ![TV display with German headings and colour-coded pickup numbers](assets/screenshots/tv.png)
 
@@ -53,7 +52,7 @@ Units sold, revenue, calculated profit, and breakdowns by product and hour.
 - Product, extras, image, user and settings management
 - Server-enforced roles and an audit log
 - ZIP backup download and validated restore
-- German and Turkish interfaces, dark and light themes
+- Bilingual interface, dark and light themes
 - Multiple checkouts with individual customer displays; the real deployment
   described above uses one checkout
 
